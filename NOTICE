@@ -1,0 +1,33 @@
+NOTICE — attribution and scope of licensing
+==========================================
+
+This repository contains two kinds of material, with different licensing:
+
+1. Tooling and documentation — the build code in gen_warmup_ly.py, plus
+   README.md and AGENTS.md. Licensed under the MIT License (see LICENSE),
+   Copyright (c) 2026 José Pedro Dias.
+
+2. Transcribed musical content — the 12-exercise warmup routine encoded in
+   the note-level spec inside gen_warmup_ly.py and in every score file
+   derived from it: startpowerdrummer_warmup.ly,
+   startpowerdrummer_warmup.musicxml, startpowerdrummer_warmup.pdf,
+   startpowerdrummer_warmup.midi and startpowerdrummer_warmup.mscz.
+
+   Derivation chain of the musical content:
+     * the warmup routine was authored and performed by Russell Holzman
+       (@starpowerdrummer) in his video "My daily drum warmup (playalong)
+       ASMR" (https://www.youtube.com/watch?v=mgdHvjJ7ljg) — the musical
+       content is his;
+     * A. Hearth (Hearth Sheet Music,
+       https://hearthsheetmusic.weebly.com/drums.html) published a PDF
+       transcription, used here only as a cross-check, as it was not
+       directly usable for playalong practice;
+     * the score files in this repository are an independent retranscription
+       by José Pedro Dias, engraved for personal study and practice.
+
+   The musical content remains the property of its original authors and is
+   NOT covered by the MIT License. It is reproduced here for personal study
+   and educational use only.
+
+If you share, perform, or build upon these materials, please credit
+Russell Holzman (@starpowerdrummer) and A. Hearth (Hearth Sheet Music).

@@ -19,6 +19,8 @@ https://hearthsheetmusic.weebly.com/drums.html.
 | `startpowerdrummer_warmup.musicxml`           | generated MusicXML 3.1 (validated by MuseScore round-trip)                                                                      |
 | `startpowerdrummer_warmup.pdf` / `.midi`      | LilyPond output; MIDI plays every exercise twice (5:36 at 60 bpm)                                                               |
 | `startpowerdrummer_warmup.mscz`               | MuseScore project — imported from the MusicXML, then hand-tweaked (editing/playback). Not produced by the generator: re-import if the spec ever changes |
+| `LICENSE`                                     | MIT license covering the tooling + docs (`gen_warmup_ly.py`, `README.md`, `AGENTS.md`) |
+| `NOTICE`                                      | attribution + scope: the transcribed exercises remain Russell Holzman's / A. Hearth's, reproduced for personal/educational use — NOT MIT |
 
 
 Regenerate + engrave:

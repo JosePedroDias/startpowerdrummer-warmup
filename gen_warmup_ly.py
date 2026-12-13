@@ -11,6 +11,10 @@ so both artifacts are generated from the same note-level spec to guarantee
 they agree. Transcription was verified against the source PDF (text+vector
 layers) and an independent Audiveris OMR run; see AGENTS.md.
 
+Licensing: this build code is MIT-licensed (see LICENSE); the transcribed
+exercises encoded in the spec below — and every score file generated from
+it — remain the property of their original authors (see NOTICE).
+
 Regenerate with:      python3 gen_warmup_ly.py
 Then engrave with:    lilypond -dno-point-and-click startpowerdrummer_warmup.ly
 """
